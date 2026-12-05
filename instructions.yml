@@ -1,5 +1,0 @@
-install_type:
-  main:
-    default: none
-    mods: force-from-list
-    resourcepacks: merge
